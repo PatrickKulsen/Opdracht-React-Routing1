@@ -1,0 +1,56 @@
+
+.navbar {
+    display: flex;
+    align-items: center;
+    background-color: #222;
+    padding: 10px 30px;
+    color: white;
+}
+
+/* Logo */
+.navbar img {
+    height: 45px;
+    width: auto;
+    margin-right: 15px;
+}
+
+/* Bedrijfsnaam */
+.navbar h3 {
+    margin: 0;
+    font-size: 24px;
+    color: white;
+}
+
+/* Menu */
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin-left: auto;
+    padding: 0;
+    gap: 30px;
+}
+
+/* Menu-items */
+.navbar li {
+    margin: 0;
+}
+
+/* Links */
+.default-link {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Hover-effect */
+.default-link:hover {
+    color: #00c8a0;
+}
+
+/* Actieve link */
+.default-link.active {
+    color: #00c8a0;
+    font-weight: bold;
+}
